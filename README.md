@@ -11,4 +11,4 @@
 
 
 __  
-![gif](https://i.ibb.co/LdwsFMJg/coding.gif){: style="display: block; margin: 0 auto;"}
+![gif](https://i.ibb.co/LdwsFMJg/coding.gif)
